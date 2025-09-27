@@ -1,0 +1,5 @@
+streamlit>=1.28.0
+silero-vad>=4.0.0
+onnxruntime>=1.16.1
+imageio-ffmpeg>=0.4.9
+numpy<2.0.0

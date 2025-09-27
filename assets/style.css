@@ -1,0 +1,46 @@
+:root{
+  --violet:#6F4FF2; --yellow:#FFD95A;
+  --text:#1C1C28; --muted:#667085;
+  --border:#E7E8EE; --bg:#FFFFFF; --bg2:#F7F8FC;
+}
+
+/* ページ余白 */
+.block-container{padding-top:1.6rem; padding-bottom:3rem}
+
+/* ヒーロー */
+.hero{ text-align:center; padding:1.2rem 0 1.2rem }
+.hero h1{
+  margin:0; font-size:clamp(28px,4vw,44px); font-weight:800;
+  background:linear-gradient(90deg,var(--violet),var(--yellow));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.hero p{ color:var(--muted); margin-top:.4rem }
+
+/* カード視覚（container + 内部要素で整える） */
+.section-title{ margin:0 0 .75rem 0 }
+
+/* ラジオを横並びで詰める */
+.radio-inline [role="radiogroup"]{display:flex; gap:12px; flex-wrap:wrap}
+
+/* バッジ（上限表示などに使用） */
+.badge{
+  display:inline-block; background:var(--yellow); color:#000;
+  font-size:.78rem; padding:.25rem .5rem; border-radius:999px;
+}
+
+/* プレビュー：未生成時の枠 */
+.video-placeholder{
+  width:100%; max-width:580px; min-height:420px;
+  margin-inline:auto; border-radius:14px;
+  border:1px dashed var(--border); background:#FAFAFC;
+  display:flex; align-items:center; justify-content:center;
+  color:var(--muted); text-align:center; padding:1rem;
+}
+.video-ready{
+  width:100%; max-width:580px; margin-inline:auto;
+  border-radius:14px; border:1px solid var(--border); background:#000; overflow:hidden;
+}
+
+/* CTA */
+.cta-wrap{ display:flex; flex-direction:column; gap:.5rem }
+.cta-meta{ color:var(--muted); font-size:.92rem }
